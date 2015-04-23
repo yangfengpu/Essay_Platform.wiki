@@ -1,3 +1,1 @@
- # Welcome to the Essay_Platform wiki!
-
- ## test
+[[語法範例|Example]] 
